@@ -16,3 +16,5 @@ emotion predictions using an IBM Watson NLP endpoint.
 - `CODE_OF_CONDUCT`
 - `CONTRIBUTING.md`
 - `simple-interest.sh`
+
+Minor typo fix applied in bug-fix-typo branch.
