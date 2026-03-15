@@ -1,9 +1,18 @@
-# Emotion Detector.
-import requests
+# Emotion Detector
 
-def emotion_detector(text_to_analyze):
-    url = 'https://sn-watson-emotion.p.cloud.ibm.com/v1/watson.runtime.nlp.v1/NlpService/EmotionPredict'
-    header = {"grpc-metadata-mm-model-id": "emotion_aggregated-workflow_lang_en_stock"}
-    myobj = { "raw_document": { "text": text_to_analyze } }
-    response = requests.post(url, json=myobj, headers=header)
-    return response.text
+Emotion Detector is a simple project that analyzes input text and returns
+emotion predictions using an IBM Watson NLP endpoint.
+
+## Project Details
+
+- Project name: Emotion Detector
+- Purpose: Detect emotions from user-provided text
+- Language: Python
+
+## Repository Files
+
+- `README.md`
+- `LICENSE` (Apache 2.0)
+- `CODE_OF_CONDUCT`
+- `CONTRIBUTING.md`
+- `simple-interest.sh`
