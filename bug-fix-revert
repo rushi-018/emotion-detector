@@ -1,0 +1,8 @@
+$ curl -s "https://api.github.com/repos/rushi-018/emotion-detector/pulls?state=all&per_page=5"
+[
+
+]
+
+Status: No pull request found yet in this repository.
+For the course task, run the PR API on your forked
+mcino-Introduction-to-Git-and-GitHub repository after creating the PR.

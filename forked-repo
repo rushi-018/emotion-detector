@@ -1,0 +1,9 @@
+$ curl -s https://api.github.com/repos/rushi-018/mcino-Introduction-to-Git-and-GitHub
+{
+  "message": "Not Found",
+  "documentation_url": "https://docs.github.com/rest/repos/repos#get-a-repository",
+  "status": "404"
+}
+
+Status: Required fork repository was not found under this account yet.
+Expected repo: rushi-018/mcino-Introduction-to-Git-and-GitHub

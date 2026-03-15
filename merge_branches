@@ -1,0 +1,8 @@
+$ git checkout main
+Switched to branch 'main'
+
+$ git merge bug-fix-typo
+Updating 0425f03..2996862
+Fast-forward
+ README.md | 2 ++
+ 1 file changed, 2 insertions(+)

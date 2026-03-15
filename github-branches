@@ -1,0 +1,4 @@
+$ git branch -a -vv
+  bug-fix-typo        2996862 Fix typo in README
+* main                2996862 Fix typo in README
+  remotes/origin/main f206e7b initial commit
